@@ -47,32 +47,6 @@ public class GewichtService
         var userId = GetUserIdFromContext();
         await _gewichtData.DeleteGewicht(idGewicht, userId);
     }
-
-    // Doelgewicht-methodes
-    public async Task<List<DoelGewichtDetails>> GetDoelGewicht()
-    {
-        var userId = GetUserIdFromContext();
-        return await _gewichtData.GetDoelGewicht(userId);
-    }
-
-    public async Task SetDoelGewicht(double doelgewicht)
-    {
-        var userId = GetUserIdFromContext();
-        await _gewichtData.SetDoelGewicht(doelgewicht, userId);
-    }
-
-    public async Task EditDoelGewicht(int idDoelGewicht, double? doelgewicht, DateTime? datumBehaald)
-    {
-        var userId = GetUserIdFromContext();
-        await _gewichtData.EditDoelGewicht(idDoelGewicht, doelgewicht, datumBehaald, userId);
-    }
-
-    public async Task DeleteDoelGewicht(int idDoelGewicht)
-    {
-        var userId = GetUserIdFromContext();
-        await _gewichtData.DeleteDoelGewicht(idDoelGewicht, userId);
-    }
-
     
     private string GetUserIdFromContext()
     {

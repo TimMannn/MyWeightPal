@@ -110,56 +110,5 @@ namespace Testen.UnitTesten
 
             _gewichtDataMock.Verify(g => g.DeleteGewicht(id, TestUserId), Times.Once);
         }
-
-        [TestMethod]
-        public async Task GetDoelGewicht_CallsDataLayerWithUserIdAndReturnsList()
-        {
-            var expectedList = new List<DoelGewichtDetails>
-            {
-                new DoelGewichtDetails { Doelgewicht = 70.0, Id = 1 },
-                new DoelGewichtDetails { Doelgewicht = 68.0, Id = 2 }
-            };
-
-            _gewichtDataMock.Setup(g => g.GetDoelGewicht(TestUserId)).ReturnsAsync(expectedList);
-
-            var result = await _gewichtService.GetDoelGewicht();
-
-            Assert.AreEqual(2, result.Count);
-            Assert.AreEqual(70.0, result[0].Doelgewicht);
-            Assert.AreEqual(68.0, result[1].Doelgewicht);
-            _gewichtDataMock.Verify(g => g.GetDoelGewicht(TestUserId), Times.Once);
-        }
-
-        [TestMethod]
-        public async Task SetDoelGewicht_CallsDataLayerWithCorrectValueAndUserId()
-        {
-            double doelGewicht = 68.5;
-
-            await _gewichtService.SetDoelGewicht(doelGewicht);
-
-            _gewichtDataMock.Verify(g => g.SetDoelGewicht(doelGewicht, TestUserId), Times.Once);
-        }
-
-        [TestMethod]
-        public async Task EditDoelGewicht_CallsDataLayerWithCorrectParametersAndUserId()
-        {
-            int id = 1;
-            double? doelGewicht = 67.0;
-            DateTime? datumBehaald = DateTime.Today;
-
-            await _gewichtService.EditDoelGewicht(id, doelGewicht, datumBehaald);
-
-            _gewichtDataMock.Verify(g => g.EditDoelGewicht(id, doelGewicht, datumBehaald, TestUserId), Times.Once);
-        }
-
-        [TestMethod]
-        public async Task DeleteDoelGewicht_CallsDataLayerWithCorrectIdAndUserId()
-        {
-            int id = 3;
-
-            await _gewichtService.DeleteDoelGewicht(id);
-
-            _gewichtDataMock.Verify(g => g.DeleteDoelGewicht(id, TestUserId), Times.Once);
-        }
     }
 }
