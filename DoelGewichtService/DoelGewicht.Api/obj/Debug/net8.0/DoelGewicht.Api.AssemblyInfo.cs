@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DoelGewicht.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59d7b48c8f1f4254e836c69aa6e6f234e142c68e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a42ab36cd327cc4137d9e2d8fc303cee16b9517f")]
 [assembly: System.Reflection.AssemblyProductAttribute("DoelGewicht.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DoelGewicht.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

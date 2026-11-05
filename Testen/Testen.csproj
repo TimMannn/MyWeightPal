@@ -21,7 +21,6 @@
 
     <ItemGroup>
       <Folder Include="EndToEndTesten\" />
-      <Folder Include="IntegrationTesten\" />
     </ItemGroup>
 
     <ItemGroup>
