@@ -22,32 +22,6 @@ namespace DAL.Migrations
 
             MySqlModelBuilderExtensions.AutoIncrementColumns(modelBuilder);
 
-            modelBuilder.Entity("DAL.Models.DoelGewichtModel", b =>
-                {
-                    b.Property<int>("id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("id"));
-
-                    b.Property<string>("UserId")
-                        .IsRequired()
-                        .HasColumnType("longtext");
-
-                    b.Property<DateTime?>("datumBehaald")
-                        .HasColumnType("datetime(6)");
-
-                    b.Property<DateTime>("datumToegevoegd")
-                        .HasColumnType("datetime(6)");
-
-                    b.Property<double>("doelgewicht")
-                        .HasColumnType("double");
-
-                    b.HasKey("id");
-
-                    b.ToTable("DoelGewichtModel");
-                });
-
             modelBuilder.Entity("DAL.Models.GewichtModel", b =>
                 {
                     b.Property<int>("id")

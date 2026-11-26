@@ -3,8 +3,8 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace DoelGewicht.Api.Models;
 
-// Zelfde entity en zelfde tabel ("DoelGewichtModel") als in de DAL van de hoofdapp.
-[Table("DoelGewichtModel")]
+// Eigen tabel in de eigen database "DoelGewicht" van de microservice.
+[Table("DoelGewichten")]
 public class DoelGewichtModel
 {
     [Key]
@@ -19,5 +19,6 @@ public class DoelGewichtModel
     public DateTime? datumBehaald { get; set; }
 
     [Required]
+    [MaxLength(255)]
     public string UserId { get; set; } = null!;
 }
