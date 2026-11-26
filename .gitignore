@@ -1,0 +1,10 @@
+# Build output
+**/bin/
+**/obj/
+**/TestResults/
+**/coverage/
+
+# IDE / OS
+.DS_Store
+*.DotSettings.user
+.vs/
