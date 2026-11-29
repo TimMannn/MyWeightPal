@@ -19,6 +19,14 @@ services:
       - mynetwork
     restart: always
 
+  doelgewicht:
+    image: timverbakel/myweightpal-doelgewicht:latest
+    ports:
+      - "5002:8080"
+    networks:
+      - mynetwork
+    restart: always
+
   watchtower:
     image: containrrr/watchtower
     container_name: watchtower
