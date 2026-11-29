@@ -23,6 +23,8 @@ services:
     image: timverbakel/myweightpal-doelgewicht:latest
     ports:
       - "5002:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
     networks:
       - mynetwork
     restart: always
